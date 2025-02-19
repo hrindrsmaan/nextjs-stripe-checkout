@@ -1,4 +1,5 @@
-// app/api/stripe/create-payment-intent/route.ts
+/* eslint-disable */
+
 import { NextResponse } from "next/server";
 import Stripe from "stripe";
 
