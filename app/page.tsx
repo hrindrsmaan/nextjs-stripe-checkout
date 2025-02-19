@@ -25,6 +25,24 @@ export default function Home() {
           </div>
         </header>
 
+        <section className="bg-white shadow p-6 rounded-lg mb-12">
+          <h2 className="text-2xl font-bold text-gray-800 mb-4">
+            Experience Stripe Checkout
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <Link href="/redirect-checkout">
+              <button className="px-6 py-3 bg-gray-800 text-white rounded-lg shadow transition-colors duration-300 w-full">
+                Redirect Checkout
+              </button>
+            </Link>
+            <Link href="/embedded-checkout">
+              <button className="px-6 py-3 bg-gray-800 text-white rounded-lg shadow transition-colors duration-300 w-full">
+                Embedded Checkout
+              </button>
+            </Link>
+          </div>
+        </section>
+
         <section className="bg-white shadow p-6 rounded-lg">
           <h2 className="text-2xl font-bold text-gray-800 mb-4">
             Pricing Plans

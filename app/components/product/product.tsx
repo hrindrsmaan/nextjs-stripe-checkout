@@ -18,7 +18,7 @@ const Product = () => {
 
   const productDetails = {
     name: "Premium Widget",
-    price: 29.99,
+    price: 0.99,
     description: "High-quality widget with amazing features",
   };
 
