@@ -1,4 +1,3 @@
-// CheckoutForm.tsx
 "use client";
 
 import React, { useState } from "react";
@@ -43,8 +42,8 @@ const CheckoutForm = () => {
       } else if (result.paymentIntent?.status === "succeeded") {
         setPaymentSuccess(true);
       }
-    } catch (err: any) {
-      setError(err.message || "An error occurred");
+    } catch (err) {
+      setError("An error occurred");
     } finally {
       setLoading(false);
     }
