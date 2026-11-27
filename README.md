@@ -31,8 +31,8 @@ Embedded:  Browser ──POST /api/stripe/create-payment-intent──▶ client 
 ## Getting started
 
 ```bash
-git clone https://github.com/hrindrsmaan/stripe-nextjs.git
-cd stripe-nextjs
+git clone https://github.com/hrindrsmaan/nextjs-stripe-checkout.git
+cd nextjs-stripe-checkout
 npm install
 ```
 
